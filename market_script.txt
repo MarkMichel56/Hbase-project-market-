@@ -1,0 +1,144 @@
+# =====================================
+# 1. Create table 'market' with 3 column families
+# =====================================
+create 'market', 'product_info', 'supplier_info', 'sales_info'
+
+# =====================================
+# 2. Insert data (10 products x 9 cells)
+# =====================================
+# P001
+put 'market', 'P001', 'product_info:name', 'Laptop'
+put 'market', 'P001', 'product_info:category', 'Electronics'
+put 'market', 'P001', 'product_info:price', '1200.00'
+put 'market', 'P001', 'supplier_info:supplier_name', 'Tech Supply Co'
+put 'market', 'P001', 'supplier_info:supplier_country', 'USA'
+put 'market', 'P001', 'supplier_info:contact', '+1-555-0101'
+put 'market', 'P001', 'sales_info:quantity_sold', '150'
+put 'market', 'P001', 'sales_info:revenue', '180000.00'
+put 'market', 'P001', 'sales_info:last_sale_date', '2024-01-15'
+
+# P002
+put 'market', 'P002', 'product_info:name', 'Office Chair'
+put 'market', 'P002', 'product_info:category', 'Furniture'
+put 'market', 'P002', 'product_info:price', '250.00'
+put 'market', 'P002', 'supplier_info:supplier_name', 'Furniture Plus'
+put 'market', 'P002', 'supplier_info:supplier_country', 'China'
+put 'market', 'P002', 'supplier_info:contact', '+86-555-0202'
+put 'market', 'P002', 'sales_info:quantity_sold', '300'
+put 'market', 'P002', 'sales_info:revenue', '75000.00'
+put 'market', 'P002', 'sales_info:last_sale_date', '2024-01-20'
+
+# P003
+put 'market', 'P003', 'product_info:name', 'Smartphone'
+put 'market', 'P003', 'product_info:category', 'Electronics'
+put 'market', 'P003', 'product_info:price', '800.00'
+put 'market', 'P003', 'supplier_info:supplier_name', 'Mobile Direct'
+put 'market', 'P003', 'supplier_info:supplier_country', 'South Korea'
+put 'market', 'P003', 'supplier_info:contact', '+82-555-0303'
+put 'market', 'P003', 'sales_info:quantity_sold', '500'
+put 'market', 'P003', 'sales_info:revenue', '400000.00'
+put 'market', 'P003', 'sales_info:last_sale_date', '2024-01-25'
+
+# P004
+put 'market', 'P004', 'product_info:name', 'Desk'
+put 'market', 'P004', 'product_info:category', 'Furniture'
+put 'market', 'P004', 'product_info:price', '350.00'
+put 'market', 'P004', 'supplier_info:supplier_name', 'Office World'
+put 'market', 'P004', 'supplier_info:supplier_country', 'Germany'
+put 'market', 'P004', 'supplier_info:contact', '+49-555-0404'
+put 'market', 'P004', 'sales_info:quantity_sold', '200'
+put 'market', 'P004', 'sales_info:revenue', '70000.00'
+put 'market', 'P004', 'sales_info:last_sale_date', '2024-01-18'
+
+# P005
+put 'market', 'P005', 'product_info:name', 'Monitor'
+put 'market', 'P005', 'product_info:category', 'Electronics'
+put 'market', 'P005', 'product_info:price', '300.00'
+put 'market', 'P005', 'supplier_info:supplier_name', 'Display Solutions'
+put 'market', 'P005', 'supplier_info:supplier_country', 'Taiwan'
+put 'market', 'P005', 'supplier_info:contact', '+886-555-0505'
+put 'market', 'P005', 'sales_info:quantity_sold', '400'
+put 'market', 'P005', 'sales_info:revenue', '120000.00'
+put 'market', 'P005', 'sales_info:last_sale_date', '2024-01-22'
+
+# P006
+put 'market', 'P006', 'product_info:name', 'Refrigerator'
+put 'market', 'P006', 'product_info:category', 'Appliances'
+put 'market', 'P006', 'product_info:price', '900.00'
+put 'market', 'P006', 'supplier_info:supplier_name', 'Home Appliances Inc'
+put 'market', 'P006', 'supplier_info:supplier_country', 'USA'
+put 'market', 'P006', 'supplier_info:contact', '+1-555-0606'
+put 'market', 'P006', 'sales_info:quantity_sold', '100'
+put 'market', 'P006', 'sales_info:revenue', '90000.00'
+put 'market', 'P006', 'sales_info:last_sale_date', '2024-01-10'
+
+# P007
+put 'market', 'P007', 'product_info:name', 'Bookshelf'
+put 'market', 'P007', 'product_info:category', 'Furniture'
+put 'market', 'P007', 'product_info:price', '150.00'
+put 'market', 'P007', 'supplier_info:supplier_name', 'Wood Crafters'
+put 'market', 'P007', 'supplier_info:supplier_country', 'Canada'
+put 'market', 'P007', 'supplier_info:contact', '+1-555-0707'
+put 'market', 'P007', 'sales_info:quantity_sold', '250'
+put 'market', 'P007', 'sales_info:revenue', '37500.00'
+put 'market', 'P007', 'sales_info:last_sale_date', '2024-01-12'
+
+# P008
+put 'market', 'P008', 'product_info:name', 'Tablet'
+put 'market', 'P008', 'product_info:category', 'Electronics'
+put 'market', 'P008', 'product_info:price', '500.00'
+put 'market', 'P008', 'supplier_info:supplier_name', 'Tech Supply Co'
+put 'market', 'P008', 'supplier_info:supplier_country', 'USA'
+put 'market', 'P008', 'supplier_info:contact', '+1-555-0101'
+put 'market', 'P008', 'sales_info:quantity_sold', '350'
+put 'market', 'P008', 'sales_info:revenue', '175000.00'
+put 'market', 'P008', 'sales_info:last_sale_date', '2024-01-28'
+
+# P009
+put 'market', 'P009', 'product_info:name', 'Microwave'
+put 'market', 'P009', 'product_info:category', 'Appliances'
+put 'market', 'P009', 'product_info:price', '200.00'
+put 'market', 'P009', 'supplier_info:supplier_name', 'Kitchen Pro'
+put 'market', 'P009', 'supplier_info:supplier_country', 'Japan'
+put 'market', 'P009', 'supplier_info:contact', '+81-555-0909'
+put 'market', 'P009', 'sales_info:quantity_sold', '450'
+put 'market', 'P009', 'sales_info:revenue', '90000.00'
+put 'market', 'P009', 'sales_info:last_sale_date', '2024-01-30'
+
+# P010
+put 'market', 'P010', 'product_info:name', 'Sofa'
+put 'market', 'P010', 'product_info:category', 'Furniture'
+put 'market', 'P010', 'product_info:price', '800.00'
+put 'market', 'P010', 'supplier_info:supplier_name', 'Comfort Living'
+put 'market', 'P010', 'supplier_info:supplier_country', 'Italy'
+put 'market', 'P010', 'supplier_info:contact', '+39-555-1010'
+put 'market', 'P010', 'sales_info:quantity_sold', '120'
+put 'market', 'P010', 'sales_info:revenue', '96000.00'
+put 'market', 'P010', 'sales_info:last_sale_date', '2024-01-14'
+
+# =====================================
+# 3. Queries
+# =====================================
+
+# Q1: Get one product
+get 'market', 'P001'
+
+# Q2: Scan the supplier family only
+scan 'market', {COLUMNS => 'supplier_info'}
+
+# Q3: Electronics products only
+scan 'market', {FILTER => "SingleColumnValueFilter('product_info','category',=,'binary:Electronics',true,true)"}
+
+# Q4: Update a price and read it back
+put 'market', 'P001', 'product_info:price', '1150.00'
+get 'market', 'P001', {COLUMN => 'product_info:price'}
+
+# Q5: Count rows
+count 'market'
+
+# Q6: Delete one product and recount
+deleteall 'market', 'P010'
+get 'market', 'P010'
+count 'market'
+
+exit
