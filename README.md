@@ -1,4 +1,4 @@
-# NTI Market HBase Project
+#  Market HBase Project
 
 A small HBase project that stores product, supplier and sales data in one table called `market`.
 
